@@ -94,7 +94,7 @@ export function WebsiteTour() {
           </div>
 
           <div ref={moveToItemRef} className="video-title sign-up-and-in-holder">
-              <h1>UK-Elearn Website tour</h1>
+              <h2>UK-Elearn Website tour</h2>
           </div>
 
     <section className="tuto-section">

@@ -85,7 +85,8 @@ body{
   flex-direction: column;
   padding: 1em;
 }
-.info-title h1 {
+.info-title p {
+  font-size: 2rem;
   text-align: center;
   font-family: Georgia, 'Times New Roman', Times, serif;
   color: var(--text-color);
@@ -1786,7 +1787,7 @@ footer{
   display: flex;
   justify-content: center;
 }
-.video-title h1 {
+.video-title h2 {
   border-bottom: 2px dotted hsl(37, 100%, 45%);
 }
 
