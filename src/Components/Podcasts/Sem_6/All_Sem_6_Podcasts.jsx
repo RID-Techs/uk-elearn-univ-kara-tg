@@ -1,7 +1,17 @@
 import { Link } from "react-router-dom";
 export function Sem_6_Podcasts () {
-  const academic_Writing = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762090/Acdemic_writing_xubc1v.aac";
-  const literary_theory = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762102/Theory_wcfdrs.aac";
+  const podcasts = [
+    {
+      title: "Technique de Rédaction Académique",
+      content: "Explanation of the course",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762090/Acdemic_writing_xubc1v.aac"
+    },
+    {
+      title: "Literary Theory and Criticism",
+      content: "Explanation of the course",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762102/Theory_wcfdrs.aac"
+    }
+  ]
   const getMemberStatus = localStorage.getItem("isSignedIn");
   const isMember = getMemberStatus === "true";
   return (
@@ -41,18 +51,18 @@ export function Sem_6_Podcasts () {
     </div>
 
         <div className="cours-podcasts-holder">
-
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : Technique de Rédaction Académique </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Content : Explanation of the course</p>
-            {
+      {podcasts.map((item, index) => (
+        <div key={index} className="cours-podcast">
+        <div className="cours-podcast-header">
+          <p><span className="podcast-underliner">Podcast</span> : {item.title}</p>
+        </div>
+        <div className="cours-podcast-body">
+          <p>Content : {item.content}</p>
+          {
               isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-            <source src={academic_Writing} type="audio/aac" />
-            </audio>
+          <audio controls crossOrigin="anonymous" preload="metadata">
+            <source src={item.src} type="audio/aac" />
+          </audio>
                 
               ) : (
               <div className="podcast-not-allowed">
@@ -60,31 +70,10 @@ export function Sem_6_Podcasts () {
               </div>
               )
             }
-          </div>
         </div>
-
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : Literary Theory and Criticism </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Content : Explanation of the course</p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-            <source src={literary_theory} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-
-        </div>
+    </div>
+))}
+  </div>
         </>
   )
 }

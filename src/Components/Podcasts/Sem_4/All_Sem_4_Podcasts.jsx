@@ -1,8 +1,22 @@
 import { Link } from "react-router-dom";
 export function Sem_4_Podcasts () {
-  const the_contrast = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762150/Contrast_zox1ce.aac";
-  const prince_of_parthia = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762154/Parthia_zknl0m.aac";
-  const oral_speaking = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762145/Oral_speaking_Sem_4_ixk2dr.aac";
+  const podcasts = [
+    {
+      title: "Oral Speaking Tips",
+      content: "Steps to confidently holding the floor in public",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762145/Oral_speaking_Sem_4_ixk2dr.aac"
+    },
+    {
+      title: "American Drama At Its Origins",
+      content: "Case Study : Thomas Godfrey's The Prince Of Parthia",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762154/Parthia_zknl0m.aac"
+    },
+    {
+      title: "American Drama At Its Origins",
+      content: "Case Study : Royall Tyler's The Contrast",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768762150/Contrast_zox1ce.aac"
+    }
+  ];
   const getMemberStatus = localStorage.getItem("isSignedIn");
   const isMember = getMemberStatus === "true";
   return (
@@ -40,20 +54,19 @@ export function Sem_4_Podcasts () {
         </div>
       </div>
     </div>
-
-        <div className="cours-podcasts-holder">
-
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : Oral Speaking Tips </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Content : Steps to confidently holding the floor in public </p>
-            {
+    <div className="cours-podcasts-holder">
+      {podcasts.map((item, index) => (
+        <div key={index} className="cours-podcast">
+        <div className="cours-podcast-header">
+          <p><span className="podcast-underliner">Podcast</span> : {item.title}</p>
+        </div>
+        <div className="cours-podcast-body">
+          <p>Content : {item.content}</p>
+          {
               isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-            <source src={oral_speaking} type="audio/aac" />
-            </audio>
+          <audio controls crossOrigin="anonymous" preload="metadata">
+            <source src={item.src} type="audio/aac" />
+          </audio>
                 
               ) : (
               <div className="podcast-not-allowed">
@@ -61,50 +74,10 @@ export function Sem_4_Podcasts () {
               </div>
               )
             }
-          </div>
         </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : American Drama At Its Origins </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Case Study : Thomas Godfrey{"'"}s <em>The Prince Of Parthia</em> </p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-            <source src={prince_of_parthia} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : American Drama At Its Origins </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Case Study : Royall Tyler{"'"}s <em>The Contrast</em> </p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-            <source src={the_contrast} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-
-        </div>
+    </div>
+))}
+  </div>
         </>
   )
 }

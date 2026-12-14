@@ -3,8 +3,18 @@ import { Link } from "react-router-dom";
 
 export function Sem_1_Podcasts () {
   // const MTU_INTRODUCTION_STEPS = "https://oousnjsxqzaocpqjfvkp.supabase.co/storage/v1/object/public/e-learning/Sem_1/MTU_INTRO.ogg";
-  const MTU_INTRODUCTION_STEPS = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761470/MTU_INTRO_awctie.ogg";
-  const Phonetics_phonology = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761521/Phonetics_phonology_fitjjs.aac";
+  const podcasts = [
+    {
+      title: "Phonetics & Phonology",
+      content: "Explanation of the course",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761521/Phonetics_phonology_fitjjs.aac"
+    },
+    {
+      title: "Méthodologie du Travail Universitaire",
+      content: "Introduction Steps",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761470/MTU_INTRO_awctie.ogg"
+    }
+  ]
   const getMemberStatus = localStorage.getItem("isSignedIn");
   const isMember = getMemberStatus === "true";
 
@@ -45,48 +55,30 @@ export function Sem_1_Podcasts () {
       </div>
     </div>
 
-        <div className="cours-podcasts-holder">
-
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : Phonetics & Phonology </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Content : Explanation of the course</p>
-            {
+       <div className="cours-podcasts-holder">
+      {podcasts.map((item, index) => (
+        <div key={index} className="cours-podcast">
+        <div className="cours-podcast-header">
+          <p><span className="podcast-underliner">Podcast</span> : {item.title}</p>
+        </div>
+        <div className="cours-podcast-body">
+          <p>Content : {item.content}</p>
+          {
               isMember ? (
-                <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-                  <source src={Phonetics_phonology} type="audio/aac" />
-                </audio>
+          <audio controls crossOrigin="anonymous" preload="metadata">
+            <source src={item.src} type="audio/aac" />
+          </audio>
+                
               ) : (
               <div className="podcast-not-allowed">
                 <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
               </div>
               )
             }
-          </div>
         </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : Méthodologie du Travail Universitaire </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Content : Introduction Steps</p>
-            {
-              isMember ? (
-                <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-                  <source src={MTU_INTRODUCTION_STEPS} type="audio/aac" />
-                </audio>
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-
-        </div>
+    </div>
+))}
+  </div>
         
         </>
   )

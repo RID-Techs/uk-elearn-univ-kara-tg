@@ -1,19 +1,77 @@
 import { Link } from "react-router-dom";
 export function Sem_3_Podcasts () {
-  const American_Novel = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761682/American_Novel_zdlyub.aac";
-  const Uncle_Tom = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761740/Uncle_Tom_ofdrgw.aac";
-  const New_Names = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761675/NewNames_srdfua.aac";
-  const Railroad = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761690/Railroad_pba2vu.aac";
-  const Huckleberry_Finn = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761736/Huckleberry_Finn_l6et5r.aac";
-  const English_18_Novel = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761708/English_18_Novel_bxayht.aac";
-  const The_Lion_and_Jewel = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761723/The_Lion_and_Jewel_hd1h64.aac";
-  const Morphology = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761729/Morphology_foti4p.aac";
-  const African_drama = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761650/African_drama_ughbj7.aac";
-  const Yellow_Yellow = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761712/Yellow_Yellow_hcfflz.ogg";
-  const Yellow_Characters = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761692/Yellow_Characterization_su7mzl.ogg";
-  const Yellow_SecondCharacters = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761698/Yellow_Secondary_fr2p8v.ogg";
-  const Yellow_Themes = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761702/Yellow_Themes_gc34wk.ogg";
-  const Yellow_French = "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761696/Yellow_French_iwdfgg.ogg";
+  const podcasts = [
+    {
+      title: "Morphology & Syntax",
+      content: "Explanation of key concepts",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761729/Morphology_foti4p.aac"
+    },
+    {
+      title: "American Novel",
+      content: "Explanation of the course",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761682/American_Novel_zdlyub.aac"
+    },
+    {
+      title: "American Novel",
+      content: "Case Study : Harriet Beecher Stowe's Uncle Tom's Cabin",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761740/Uncle_Tom_ofdrgw.aac"
+    },
+    {
+      title: "American Novel",
+      content: "Case Study : Mark Twain's The Adventures of Huckleberry Finn",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761736/Huckleberry_Finn_l6et5r.aac"
+    },
+    {
+      title: "American Novel",
+      content: "Case Study : Colson Whitehead's The Underground Railroad",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761690/Railroad_pba2vu.aac"
+    },
+    {
+      title: "American Novel",
+      content: "Case Study : Noviolet Bulawayo's We Need New Names",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761675/NewNames_srdfua.aac"
+    },
+    {
+      title: "18th Century English Novel",
+      content: "Explanation of the course",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761708/English_18_Novel_bxayht.aac"
+    },
+    {
+      title: "African Drama",
+      content: "Explanation of the course",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761650/African_drama_ughbj7.aac"
+    },
+    {
+      title: "African Drama",
+      content: "Case Study : Wole Soyinka's The Lion and the Jewel",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761723/The_Lion_and_Jewel_hd1h64.aac"
+    },
+    {
+      title: "African Novel",
+      content: "Case Study : Kaine Agary's Yellow Yellow",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761712/Yellow_Yellow_hcfflz.ogg"
+    },
+    {
+      title: "African Novel",
+      content: "Case Study : Kaine Agary's Yellow Yellow (Characterization)",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761692/Yellow_Characterization_su7mzl.ogg"
+    },
+    {
+      title: "African Novel",
+      content: "Case Study : Kaine Agary's Yellow Yellow (Secondary Characters)",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761698/Yellow_Secondary_fr2p8v.ogg"
+    },
+    {
+      title: "African Novel",
+      content: "Case Study : Kaine Agary's Yellow Yellow (Themes)",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761702/Yellow_Themes_gc34wk.ogg"
+    },
+    {
+      title: "African Novel",
+      content: "Case Study : Kaine Agary's Yellow Yellow (French Version)",
+      src: "https://res.cloudinary.com/ddejfyqlw/video/upload/v1768761696/Yellow_French_iwdfgg.ogg"
+    }
+  ]
   const getMemberStatus = localStorage.getItem("isSignedIn");
   const isMember = getMemberStatus === "true";
   return (
@@ -51,19 +109,18 @@ export function Sem_3_Podcasts () {
         </div>
       </div>
     </div>
-
-        <div className="cours-podcasts-holder">
-
-      <div className="cours-podcast">
+    <div className="cours-podcasts-holder">
+      {podcasts.map((item, index) => (
+        <div key={index} className="cours-podcast">
         <div className="cours-podcast-header">
-          <p><span className="podcast-underliner">Podcast</span> : Morphology & Syntax</p>
+          <p><span className="podcast-underliner">Podcast</span> : {item.title}</p>
         </div>
         <div className="cours-podcast-body">
-          <p>Content : Explanation of key concepts</p>
+          <p>Content : {item.content}</p>
           {
               isMember ? (
-          <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-            <source src={Morphology} type="audio/aac" />
+          <audio controls crossOrigin="anonymous" preload="metadata">
+            <source src={item.src} type="audio/aac" />
           </audio>
                 
               ) : (
@@ -73,265 +130,10 @@ export function Sem_3_Podcasts () {
               )
             }
         </div>
-      </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : American Novel </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Content : Explanation of the course</p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={American_Novel} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : American Novel </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Case Study : Harriet Beecher Stowe{"'"}s <em>Uncle Tom{"'"}s Cabin</em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={Uncle_Tom} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : American Novel </p>
-          </div>
-          <div className="cours-podcast-body">
-          <p>Case Study : Mark Twain{"'"}s <em>The Adventures of Huckleberry Finn </em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={Huckleberry_Finn} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-        <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : American Novel </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Case Study : Colson Whitehead{"'"}s <em>The Underground Railroad</em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={Railroad} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-        <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : American Novel </p>
-          </div>
-          <div className="cours-podcast-body">
-            <p>Case Study : Noviolet Bulawayo{"'"}s <em>We Need New Names</em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={New_Names} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : 18<sup>th</sup> Century English Novel </p>
-          </div>
-          <div className="cours-podcast-body">
-          <p>Content : Explanation of the course</p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={English_18_Novel} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : African Drama</p>
-          </div>
-          <div className="cours-podcast-body">
-          <p>Content : Explanation of the course</p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={African_drama} type="audio/aac" />
-            </audio>
-                
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : African Drama</p>
-          </div>
-          <div className="cours-podcast-body">
-          <p>Case Study : Wole Soyinka{"'"}s <em>The Lion and the Jewel</em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={The_Lion_and_Jewel} type="audio/aac" />
-            </audio>
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : African Novel</p>
-          </div>
-          <div className="cours-podcast-body">
-          <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow</em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={Yellow_Yellow} type="audio/aac" />
-            </audio>
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : African Novel</p>
-          </div>
-          <div className="cours-podcast-body">
-          <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow (Characterization)</em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={Yellow_Characters} type="audio/aac" />
-            </audio>
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : African Novel</p>
-          </div>
-          <div className="cours-podcast-body">
-          <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow (Secondary Characters)</em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={Yellow_SecondCharacters} type="audio/aac" />
-            </audio>
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : African Novel</p>
-          </div>
-          <div className="cours-podcast-body">
-          <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow (Themes)</em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={Yellow_Themes} type="audio/aac" />
-            </audio>
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-          <div className="cours-podcast">
-          <div className="cours-podcast-header">
-            <p><span className="podcast-underliner">Podcast</span> : African Novel</p>
-          </div>
-          <div className="cours-podcast-body">
-          <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow (French Version)</em></p>
-            {
-              isMember ? (
-            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
-              <source src={Yellow_French} type="audio/aac" />
-            </audio>
-              ) : (
-              <div className="podcast-not-allowed">
-                <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>
-              </div>
-              )
-            }
-          </div>
-        </div>
-
-
-        </div>
+    </div>
+))}
+  </div>
+        
         </>
   )
 }
