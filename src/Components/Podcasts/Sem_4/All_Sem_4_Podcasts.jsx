@@ -51,7 +51,7 @@ export function Sem_4_Podcasts () {
             <p>Content : Steps to confidently holding the floor in public </p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={oral_speaking} type="audio/aac" />
             </audio>
                 
@@ -71,7 +71,7 @@ export function Sem_4_Podcasts () {
             <p>Case Study : Thomas Godfrey{"'"}s <em>The Prince Of Parthia</em> </p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={prince_of_parthia} type="audio/aac" />
             </audio>
                 
@@ -91,7 +91,7 @@ export function Sem_4_Podcasts () {
             <p>Case Study : Royall Tyler{"'"}s <em>The Contrast</em> </p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={the_contrast} type="audio/aac" />
             </audio>
                 

@@ -62,7 +62,7 @@ export function Sem_3_Podcasts () {
           <p>Content : Explanation of key concepts</p>
           {
               isMember ? (
-          <audio controls>
+          <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={Morphology} type="audio/aac" />
           </audio>
                 
@@ -82,7 +82,7 @@ export function Sem_3_Podcasts () {
             <p>Content : Explanation of the course</p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={American_Novel} type="audio/aac" />
             </audio>
                 
@@ -102,7 +102,7 @@ export function Sem_3_Podcasts () {
             <p>Case Study : Harriet Beecher Stowe{"'"}s <em>Uncle Tom{"'"}s Cabin</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Uncle_Tom} type="audio/aac" />
             </audio>
                 
@@ -122,7 +122,7 @@ export function Sem_3_Podcasts () {
           <p>Case Study : Mark Twain{"'"}s <em>The Adventures of Huckleberry Finn </em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Huckleberry_Finn} type="audio/aac" />
             </audio>
                 
@@ -142,7 +142,7 @@ export function Sem_3_Podcasts () {
             <p>Case Study : Colson Whitehead{"'"}s <em>The Underground Railroad</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Railroad} type="audio/aac" />
             </audio>
                 
@@ -162,7 +162,7 @@ export function Sem_3_Podcasts () {
             <p>Case Study : Noviolet Bulawayo{"'"}s <em>We Need New Names</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={New_Names} type="audio/aac" />
             </audio>
                 
@@ -182,7 +182,7 @@ export function Sem_3_Podcasts () {
           <p>Content : Explanation of the course</p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={English_18_Novel} type="audio/aac" />
             </audio>
                 
@@ -202,7 +202,7 @@ export function Sem_3_Podcasts () {
           <p>Content : Explanation of the course</p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={African_drama} type="audio/aac" />
             </audio>
                 
@@ -222,7 +222,7 @@ export function Sem_3_Podcasts () {
           <p>Case Study : Wole Soyinka{"'"}s <em>The Lion and the Jewel</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={The_Lion_and_Jewel} type="audio/aac" />
             </audio>
               ) : (
@@ -242,7 +242,7 @@ export function Sem_3_Podcasts () {
           <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Yellow_Yellow} type="audio/aac" />
             </audio>
               ) : (
@@ -261,7 +261,7 @@ export function Sem_3_Podcasts () {
           <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow (Characterization)</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Yellow_Characters} type="audio/aac" />
             </audio>
               ) : (
@@ -280,7 +280,7 @@ export function Sem_3_Podcasts () {
           <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow (Secondary Characters)</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Yellow_SecondCharacters} type="audio/aac" />
             </audio>
               ) : (
@@ -299,7 +299,7 @@ export function Sem_3_Podcasts () {
           <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow (Themes)</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Yellow_Themes} type="audio/aac" />
             </audio>
               ) : (
@@ -318,7 +318,7 @@ export function Sem_3_Podcasts () {
           <p>Case Study : Kaine Agary{"'"}s <em>Yellow Yellow (French Version)</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Yellow_French} type="audio/aac" />
             </audio>
               ) : (

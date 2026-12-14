@@ -2,6 +2,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
+const DAY = 60 * 60 * 24;
 export default defineConfig({
   server: {
     host: true,
@@ -23,7 +24,7 @@ export default defineConfig({
       manifest: {
         name: "UK-Elearn",
         short_name: "UK-Elearn",
-        description: "UK-Elearn is a web-based learning platform dedicated to providing high-quality education online to students of 'Université de Kara'. It offers a wide range of courses and resources to enhance the learning experience.",
+        description: "UK-Elearn helps students of Université de Kara access online courses and study resources, including materials for Anglophone Studies.",
         start_url: "/?source=pwa",
         display: "standalone",
         background_color: "#f7fffe",
@@ -100,19 +101,20 @@ export default defineConfig({
             },
           },
 
-          // ImageKit images (specific external images)
-          {
-            urlPattern: /^https:\/\/ik\.imagekit\.io\/g4xui13wk\/.*/i,
+           {
+            urlPattern: /^https:\/\/res\.cloudinary\.com\/.*\/video\/upload\/.*\.(mp3|wav|ogg|m4a|aac)(\?.*)?$/i,
             handler: "CacheFirst",
             options: {
-              cacheName: "learning-materials-cache",
+              cacheName: "cloudinary-audio-v1",
+              rangeRequests: true, // <-- Automatically adds Workbox RangeRequestsPlugin
               expiration: {
-                maxEntries: 100,
-                maxAgeSeconds: 2592000,
+                maxEntries: 40,
+                maxAgeSeconds: 30 * DAY,
                 purgeOnQuotaError: true,
               },
-              cacheableResponse: { statuses: [200, 206] },
-              rangeRequests: true,
+              cacheableResponse: {
+                statuses: [200], // Requires crossorigin="anonymous" on <audio>
+              },
             },
           },
 

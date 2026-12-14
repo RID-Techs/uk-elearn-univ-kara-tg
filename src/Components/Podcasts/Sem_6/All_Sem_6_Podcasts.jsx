@@ -50,7 +50,7 @@ export function Sem_6_Podcasts () {
             <p>Content : Explanation of the course</p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={academic_Writing} type="audio/aac" />
             </audio>
                 
@@ -71,7 +71,7 @@ export function Sem_6_Podcasts () {
             <p>Content : Explanation of the course</p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={literary_theory} type="audio/aac" />
             </audio>
                 

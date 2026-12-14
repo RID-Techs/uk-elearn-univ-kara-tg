@@ -55,7 +55,7 @@ export function Sem_1_Podcasts () {
             <p>Content : Explanation of the course</p>
             {
               isMember ? (
-                <audio controls>
+                <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
                   <source src={Phonetics_phonology} type="audio/aac" />
                 </audio>
               ) : (
@@ -74,7 +74,7 @@ export function Sem_1_Podcasts () {
             <p>Content : Introduction Steps</p>
             {
               isMember ? (
-                <audio controls>
+                <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
                   <source src={MTU_INTRODUCTION_STEPS} type="audio/aac" />
                 </audio>
               ) : (

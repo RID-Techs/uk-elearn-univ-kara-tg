@@ -65,7 +65,7 @@ export function Sem_5_Podcasts () {
             <p>Content : Explanation of some key concepts</p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={phono_sem_5} type="audio/aac" />
             </audio>
                 
@@ -85,7 +85,7 @@ export function Sem_5_Podcasts () {
           <p>Case Study : Toni Morrison{"'"}s <em>The Bluest Eye</em></p>
           {
               isMember ? (
-          <audio controls>
+          <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={Toni_Morrison_Bluest_Eye} type="audio/aac" />
           </audio>
                 
@@ -105,7 +105,7 @@ export function Sem_5_Podcasts () {
           <p>Case Study : Toni Morrison{"'"}s <em>The Bluest Eye (Theme of Racism and Sexism)</em></p>
           {
               isMember ? (
-          <audio controls>
+          <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={BluestRacismSexism} type="audio/aac" />
           </audio>
                 
@@ -125,7 +125,7 @@ export function Sem_5_Podcasts () {
           <p>Case Study : John Steinbeck{"'"}s <em>Of Mice and Men</em></p>
           {
               isMember ? (
-          <audio controls>
+          <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
             <source src={Of_Mice} type="audio/aac" />
           </audio>
                 
@@ -145,7 +145,7 @@ export function Sem_5_Podcasts () {
             <p>Content : Explanation of the course</p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={EnglishNovel_19ThCentury} type="audio/aac" />
             </audio>
                 
@@ -165,7 +165,7 @@ export function Sem_5_Podcasts () {
             <p>Case Study : Mary Shelly{"'"}s <em>Frankenstein</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Frankenstein} type="audio/aac" />
             </audio>
                 
@@ -185,7 +185,7 @@ export function Sem_5_Podcasts () {
           <p>Case Study : Mary Shelly{"'"}s <em>Frankenstein (Themes) </em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Frankenstein_Themes} type="audio/aac" />
             </audio>
                 
@@ -205,7 +205,7 @@ export function Sem_5_Podcasts () {
           <p>Case Study : Charles Dickens{"'"} <em>Hard Times</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Hard_Times} type="audio/aac" />
             </audio>
                 
@@ -225,7 +225,7 @@ export function Sem_5_Podcasts () {
           <p>Content : Explanation of the course</p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Discourse_analysis} type="audio/aac" />
             </audio>
                 
@@ -246,7 +246,7 @@ export function Sem_5_Podcasts () {
             {
               isMember ? (
                 
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Discourse_analysis_GRA} type="audio/aac" />
             </audio>
               ) : (
@@ -265,7 +265,7 @@ export function Sem_5_Podcasts () {
           <p>Content : Explanation of the course</p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Literature_Culture} type="audio/aac" />
             </audio>
                 
@@ -286,7 +286,7 @@ export function Sem_5_Podcasts () {
           Adichie{"'"}s <em>Purple Hibiscus</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Purple_Hibscus} type="audio/aac" />
             </audio>
                 
@@ -307,7 +307,7 @@ export function Sem_5_Podcasts () {
           Adichie{"'"}s <em>Purple Hibiscus (Theme of Culture)</em></p>
             {
               isMember ? (
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={CultureInHibiscus} type="audio/aac" />
             </audio>
                 
@@ -328,7 +328,7 @@ export function Sem_5_Podcasts () {
             {
               isMember ? (
                 
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={Things_Apart} type="audio/aac" />
             </audio>
               ) : (
@@ -348,7 +348,7 @@ export function Sem_5_Podcasts () {
             {
               isMember ? (
                 
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={SmoulderingCharcoal} type="audio/aac" />
             </audio>
               ) : (
@@ -368,7 +368,7 @@ export function Sem_5_Podcasts () {
             {
               isMember ? (
                 
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={DauntingOdyssey} type="audio/aac" />
             </audio>
               ) : (
@@ -388,7 +388,7 @@ export function Sem_5_Podcasts () {
             {
               isMember ? (
                 
-            <audio controls>
+            <audio controls crossOrigin="anonymous" preload="metadata" src="https://cloudinary.com">
               <source src={IjemMessiah} type="audio/aac" />
             </audio>
               ) : (
