@@ -136,10 +136,7 @@ export function Sem_5_Podcasts () {
           <p>Content : {item.content}</p>
           {
               isMember ? (
-          <audio controls crossOrigin="anonymous" preload="metadata">
-            <source src={item.src} type="audio/aac" />
-          </audio>
-                
+<audio src={item.src} controls crossOrigin="anonymous" preload="none" />
               ) : (
               <div className="podcast-not-allowed">
                 <p data-bs-toggle="modal" data-bs-target="#logInMember"> <span>▸</span> <span> Play 🧩🎙️</span></p>

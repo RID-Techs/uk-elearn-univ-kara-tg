@@ -76,7 +76,7 @@ export default defineConfig({
         // skipWaiting: true,
         clientsClaim: true,
         navigateFallback: "/index.html",
-        navigateFallbackDenylist: [/^\/__/, /^\/sitemap\.xml$/, /^\/robots\.txt$/],
+        navigateFallbackDenylist: [/^\/__/, /^\/sitemap\.xml$/, /^\/robots\.txt$/, /^\/api/],
 
         // 3. Keep this high (6MB) to ensure larger images/PDFs aren't skipped
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
