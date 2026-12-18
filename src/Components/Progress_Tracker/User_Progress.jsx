@@ -9,9 +9,10 @@ import { Courses_Sem_5 } from "./Courses/Sem_5_6/courses_sem_5";
 import { Courses_Sem_6 } from "./Courses/Sem_5_6/courses_sem_6";
 import { Courses_Sem_2 } from "./Courses/Sem_1_2/courses_sem_2";
 import { Courses_Sem_4 } from "./Courses/Sem_3_4/courses_sem_4";
+import { useNoIndex } from "../../Hook/NoIndex";
 
 export const User_Progress = () => {
-
+useNoIndex();
   const [sem_1_Progress, setSem_1_Progress] = useState(false);
   const [sem_2_Progress, setSem_2_Progress] = useState(false);
   const [sem_3_Progress, setSem_3_Progress] = useState(false);

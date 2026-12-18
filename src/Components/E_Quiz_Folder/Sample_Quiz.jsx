@@ -3,9 +3,10 @@ import { useEffect, useRef, useState } from "react";
 import logo from "../../assets/learns.png";
 import stars from "../../assets/stars.png";
 import create_quiz from "../../assets/create_quiz.png";
+import { useNoIndex } from "../../Hook/NoIndex";
 
 export function Create_Quiz_Extension () {
-
+useNoIndex();
     const [quizBased, setQuizBased] = useState("");
     const [quizTopic, setQuizTopic] = useState("");
     const [quizTarget, setQuizTarget] = useState("");

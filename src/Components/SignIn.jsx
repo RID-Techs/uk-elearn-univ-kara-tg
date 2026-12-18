@@ -6,8 +6,10 @@ import star from "../assets/stars_2.png";
 import username from "../assets/username.png";
 import { toast, Zoom } from "react-toastify";
 import { useState, useEffect} from "react";
+import { useNoIndex } from "../Hook/NoIndex";
 
 export function SignIn() {
+  useNoIndex();
   const [loading, setLoading] = useState("Sign in");
   const [identifiant, setIdentifiant] = useState('');
   const [dateOfCreation, setDateOfCreation] = useState("2024");

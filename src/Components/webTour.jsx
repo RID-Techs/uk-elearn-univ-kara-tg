@@ -1,7 +1,9 @@
 import stars from "../assets/stars.png";
 import logo from "../assets/learns.png";
 import { useEffect, useRef, useState } from "react";
+import { useNoIndex } from "../Hook/NoIndex";
 export function WebsiteTour() {
+  useNoIndex();
     const [dateOfCreation, setDateOfCreation]  = useState("2024");
     useEffect(() => {
         const getYear = () => {

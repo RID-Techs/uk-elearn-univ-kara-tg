@@ -1,11 +1,9 @@
 
+import { useNoIndex } from '../../Hook/NoIndex';
 import './maintenance.css';
 export function Maintenance() {
-  
+  useNoIndex();
     const getUser = localStorage.getItem('User') || "membre";
-    console.log(getUser);
-    
-  
   return (
     <>
       <div className="maintenance-container">

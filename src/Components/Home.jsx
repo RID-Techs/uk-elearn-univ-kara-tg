@@ -20,8 +20,10 @@ import { pdfFiles_sem_5, pdfFiles_sem_6 } from "../All_Couses_Docs/Sem_5_6/cours
 import { useNetworkStatus } from "../Network-Status/networkHook";
 import {isItemInCache} from "../Network-Status/itemCache";
 import { AlertInfo } from "./Alert_Msg/Alert-Info";
+import { useNoIndex } from "../Hook/NoIndex";
 
 export function Home() {
+  useNoIndex();
   const navigate = useNavigate();
   const isOnline = useNetworkStatus();
   const LogOut = () => {

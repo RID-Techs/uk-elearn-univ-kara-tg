@@ -10,9 +10,10 @@ import { Sem_1_Podcasts } from "./Podcasts/Sem_1/All_Sem_1_Podcasts";
 import { Sem_6_Podcasts } from "./Podcasts/Sem_6/All_Sem_6_Podcasts";
 import { Sem_4_Podcasts } from "./Podcasts/Sem_4/All_Sem_4_Podcasts";
 import { NavLink } from "react-router-dom";
+import { useNoIndex } from "../Hook/NoIndex";
 
 export function Podcast () {
-
+  useNoIndex();
   const [PodcastSem_1, setPodcastSem_1] = useState(false);
   const [PodcastSem_2, setPodcastSem_2] = useState(false);
   const [PodcastSem_3, setPodcastSem_3] = useState(false);

@@ -18,7 +18,9 @@ import { Link, NavLink, useNavigate } from "react-router-dom";
 import { isItemInCache } from "../Network-Status/itemCache";
 import { useNetworkStatus } from "../Network-Status/networkHook";
 import { AlertInfo } from "./Alert_Msg/Alert-Info";
+import { useNoIndex } from "../Hook/NoIndex";
 export function Get_Answers() {
+  useNoIndex();
   const navigate = useNavigate();
   const isOnline = useNetworkStatus();
   const [userFirstname] = useState(() => localStorage.getItem('userFirstname') || "Guest Learner");

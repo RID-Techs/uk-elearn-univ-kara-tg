@@ -11,8 +11,10 @@ import reward from "../assets/reward.png";
 import star from "../assets/stars_2.png";
 import { toast, Zoom } from "react-toastify";
 import { Testimony } from "./Testimonies/Testimony";
+import { useNoIndex } from "../Hook/NoIndex";
 
 export function Welcome_Page() {
+  useNoIndex();
   const navigate = useNavigate();
   const [showNote, setShowNote] = useState(null);
   const [hasReadNote, setHasReadNote] = useState(false);

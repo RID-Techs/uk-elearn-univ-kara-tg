@@ -9,8 +9,10 @@ import { Sem_2_Quiz } from "./Quiz_Sems/Sem_1_2/Q_Sem_2";
 import { Sem_4_Quiz } from "./Quiz_Sems/Sem_3_4/Q_Sem_4";
 import { Sem_5_Quiz } from "./Quiz_Sems/Sem_5_6/Q_Sem_5";
 import { Sem_6_Quiz } from "./Quiz_Sems/Sem_5_6/Q_Sem_6";
+import { useNoIndex } from "../../Hook/NoIndex";
 
 export function E_Quiz () {
+  useNoIndex();
   const [semester_1_Box, setSemester_1_Box] = useState(false);
     const [semester_2_Box, setSemester_2_Box] = useState(false);
     const [semester_3_Box, setSemester_3_Box] = useState(false);

@@ -20,7 +20,9 @@ import { S3_American_Novel_Test } from "./SEM_3_TEST/American_S3_Test";
 import { English_19th_Novel_Test } from "./SEM_5_TEST/English_19th_Century";
 import { Lit_And_Environment } from "./SEM_5_TEST/EnvironLit";
 import { Link, NavLink } from "react-router-dom";
+import { useNoIndex } from "../../Hook/NoIndex";
 export function Test() {
+  useNoIndex();
   const [testSem, setTestSem] = useState("");
 
   const getMemberStatus = localStorage.getItem("isSignedIn");

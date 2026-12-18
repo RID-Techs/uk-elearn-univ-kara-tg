@@ -7,7 +7,9 @@ import username from "../assets/username.png";
 import password from "../assets/password.png";
 import { toast, Zoom } from "react-toastify";
 import { useState, useEffect} from "react";
+import { useNoIndex } from "../Hook/NoIndex";
 export function SignUp() {
+  useNoIndex();
   const [searchParams] = useState(() => new URLSearchParams(window.location.search));
   const [name, setName] = useState(() => (searchParams.get("name") || '').trim().toUpperCase());
   const [firstname, setFirstname] = useState(() => (searchParams.get("firstname") || '').trim());

@@ -2,8 +2,10 @@ import stars from "../assets/stars.png";
 import logo from "../assets/learns.png";
 import { useEffect, useState } from "react";
 import { GetALlExamPapers } from "./Contribute/Get_Exam_Papers";
+import { useNoIndex } from "../Hook/NoIndex";
 
 export function GetAllExamPapersWrapper () {
+  useNoIndex();
     const [dateOfCreation, setDateOfCreation] = useState("2024");
     useEffect(() => {
       const getYear = () => {

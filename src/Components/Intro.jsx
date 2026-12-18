@@ -6,8 +6,10 @@ import podcast from "../assets/podcast.png";
 import open from "../assets/course.png";
 import intro from "../assets/intro.svg";
 import { useEffect, useRef, useState } from "react";
+import { useNoIndex } from "../Hook/NoIndex";
 
 export const Intro = () => {
+  useNoIndex();
   const startingSentenceRef = useRef(null);
   const [dateOfCreation, setDateOfCreation] = useState("2024");
     useEffect(() => {

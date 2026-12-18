@@ -3,8 +3,10 @@ import "./survey.css";
 import supabase from "../../Config/DbConnect"
 import { useNetworkStatus } from "../../Network-Status/networkHook";
 import { AlertInfo } from "../Alert_Msg/Alert-Info";
+import { useNoIndex } from "../../Hook/NoIndex";
 
 export const Survey = () => {
+  useNoIndex();
   const isOnline = useNetworkStatus();
   const [showThanks, setShowThanks] = useState(false);
   const [username, setUsername] = useState("");

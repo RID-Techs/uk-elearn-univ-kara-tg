@@ -4,8 +4,10 @@ import logo from "../../assets/learns.png";
 import stars from "../../assets/stars.png";
 import create_quiz from "../../assets/create_quiz.png";
 import { Link } from "react-router-dom";
+import { useNoIndex } from "../../Hook/NoIndex";
 
 export function Create_Quiz () {
+  useNoIndex();
   const unit = window.location.pathname.split("/").pop().split("-")[0];
   const semester = window.location.pathname.split("/").pop().split("-")[1].replaceAll("%20", " ");
   const decodedUnit = unit.replaceAll("%20", " ").replaceAll("%C3%A7", "ç").replaceAll("%C3%A9", "é").replaceAll("%C3%89", "É").replaceAll("%C3%A2", "â").replaceAll("%C3%A8", "è").replaceAll("%C3%AA", "ê").replaceAll("%C3%AE", "î").replaceAll("%C3%B4", "ô").replaceAll("%C3%B9", "ù").replaceAll("%C3%BB", "û").replaceAll("%C3%AE", "î").replaceAll("%C3%BB", "û").replaceAll("%C3%A0", "à").replaceAll("%27", "'");
