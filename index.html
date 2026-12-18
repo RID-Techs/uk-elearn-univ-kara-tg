@@ -82,12 +82,16 @@
       content="UK-Elearn, an online learning platform for Université de Kara students"
     />
 
-    <!-- Favicons and PWA -->
+     <!-- Legacy browsers -->
     <link rel="icon" href="/learns.ico" sizes="any" />
+    <!-- Modern desktop browsers (scales infinitely) -->
     <link rel="icon" type="image/svg+xml" href="/learns.svg" sizes="any" />
+    <!-- Standard fallback & Google Search results -->
     <link rel="icon" type="image/png" sizes="32x32" href="/learns-32x32.png" />
-    <!-- Confirm this icon exists before adding a larger PNG favicon for Google Search. -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/learns_96.png" />
+    <!-- Apple iOS Home Screen -->
     <link rel="apple-touch-icon" sizes="180x180" href="/learns_180.png" />
+
     <meta name="theme-color" content="#f7fffe" />
     <meta name="application-name" content="UK-Elearn" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -98,7 +102,6 @@
       content="black-translucent"
     />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <!-- vite-plugin-pwa injects the manifest link during production build. -->
 
     <!-- Retain only if this is an early, important image; confirm using LCP measurements. -->
     <link
@@ -111,10 +114,7 @@
     <link rel="preconnect" href="https://res.cloudinary.com" crossorigin />
 
     <!--
-      Structured data: UK-Elearn's website, homepage, application and operating
-      brand. Organization represents the project operator, not the university.
-      Only add a physical address or coordinates if they represent UK-Elearn's
-      actual operating location. The official WhatsApp channel identifies the
+      The official WhatsApp channel identifies the
       brand; the group invitation is a related community link.
     -->
     <script type="application/ld+json">
